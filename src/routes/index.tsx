@@ -51,7 +51,7 @@ function Index() {
       <section className="mx-auto max-w-6xl px-4 py-16">
         <SectionTitle kicker="Our favourites" title="Featured Bouquets" />
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {[products[0], products[5], products[6]].map((p) => <ProductCard key={p.slug} p={p} />)}
+          {[0, 5, 6].map((i) => products[i]!).map((p) => <ProductCard key={p.slug} p={p} />)}
         </div>
       </section>
 
